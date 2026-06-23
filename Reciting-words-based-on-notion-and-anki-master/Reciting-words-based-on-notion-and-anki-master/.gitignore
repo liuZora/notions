@@ -1,0 +1,9 @@
+token.ini
+TxtDataFiles/words.txt
+TxtDataFiles/words_repeat.txt
+TxtDataFiles/words_upload.txt
+TxtDataFiles/vocabularies.data
+TxtDataFiles/passage.txt
+*.png
+*.data
+TxtDataFiles
